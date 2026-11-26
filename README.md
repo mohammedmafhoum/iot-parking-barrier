@@ -34,21 +34,6 @@ An automated parking barrier built on a Raspberry Pi. It counts the cars that en
 - Python (sensor reading, counters, motor control, multithreading with locks)
 - Flask / Django (web interface)
 
-## Run it
-
-```bash
-git clone https://github.com/mohammedmafhoum/iot-parking-barrier.git
-cd iot-parking-barrier
-pip install -r requirements.txt
-python app.py
-```
-
-Then open `http://<raspberry-pi-ip>:5000` in a browser.
-
-## Photos
-
-_Add photos of the barrier and a screenshot of the website here._
-
 ## My role
 
 I designed and built the whole project myself: the wiring, the sensor code, the entry and exit counters, the servo motor control and the website to open and close the barrier.
