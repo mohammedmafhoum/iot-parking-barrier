@@ -25,13 +25,13 @@ An automated parking barrier built on a Raspberry Pi. It counts the cars that en
 ## Hardware
 
 - Raspberry Pi
-- Sensors to detect cars at the entry and at the exit
+- 2 ultrasonic sensors to detect cars at the entry and at the exit
 - Servo motor (barrier)
 - Breadboard and jumper wires
 
 ## Software
 
-- Python (sensor reading, counters, motor control)
+- Python (sensor reading, counters, motor control, multithreading with locks)
 - Flask / Django (web interface)
 
 ## Run it
